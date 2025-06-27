@@ -1,0 +1,15 @@
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\bin\Release\net8.0\selenium-manager\linux\selenium-manager
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\bin\Release\net8.0\selenium-manager\macos\selenium-manager
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\bin\Release\net8.0\selenium-manager\windows\selenium-manager.exe
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\bin\Release\net8.0\TestFramework.deps.json
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\bin\Release\net8.0\TestFramework.dll
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\bin\Release\net8.0\TestFramework.pdb
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\obj\Release\net8.0\TestFramework.csproj.AssemblyReference.cache
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\obj\Release\net8.0\TestFramework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\obj\Release\net8.0\TestFramework.AssemblyInfoInputs.cache
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\obj\Release\net8.0\TestFramework.AssemblyInfo.cs
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\obj\Release\net8.0\TestFramework.csproj.CoreCompileInputs.cache
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\obj\Release\net8.0\TestFramework.dll
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\obj\Release\net8.0\refint\TestFramework.dll
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\obj\Release\net8.0\TestFramework.pdb
+C:\Users\topem\Desktop\AutomEngineering\TestFramework\obj\Release\net8.0\ref\TestFramework.dll
